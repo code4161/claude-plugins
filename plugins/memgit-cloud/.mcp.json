@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "memgit": {
+      "type": "http",
+      "url": "https://api.memgit.dev/mcp"
+    }
+  }
+}

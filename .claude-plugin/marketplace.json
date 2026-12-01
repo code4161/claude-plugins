@@ -24,6 +24,24 @@
         "productivity",
         "version-control"
       ]
+    },
+    {
+      "name": "memgit-cloud",
+      "description": "Your memgit cloud memory in Claude Code, over a hosted connector: search, save and verify versioned memories that your other machines and teammates share. Nothing installs on your computer. Needs a memgit cloud account.",
+      "author": {
+        "name": "code4161",
+        "url": "https://memgit.dev"
+      },
+      "source": "./plugins/memgit-cloud",
+      "category": "productivity",
+      "homepage": "https://memgit.dev/docs/connector",
+      "keywords": [
+        "memory",
+        "mcp",
+        "context",
+        "productivity",
+        "version-control"
+      ]
     }
   ]
 }
